@@ -1,0 +1,8 @@
+{
+  "name": "Remix BLOOD LINK",
+  "description": "Smart Blood Donor Directory and Management System — Every Drop Counts. Every Life Matters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
